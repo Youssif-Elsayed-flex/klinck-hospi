@@ -1,0 +1,32 @@
+header{
+    background-image: url(../img/header-page.jpg);
+}
+#home{
+    height: 88vh;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+#home h1{
+    color: white;
+    font-size: 100px;
+    font-weight: 700;
+    text-shadow: 0 3px rgba(0, 0, 0, 0.466);
+    margin-bottom: 20px;
+}
+.back-color {
+    background-color: rgb(136, 184, 216) !important;
+}
+.text {
+    width: fit-content;
+}
+
+
+#topBtn {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 1000;
+    display: none;
+}

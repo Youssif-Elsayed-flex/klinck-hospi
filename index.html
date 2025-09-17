@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>training</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      img {
+        width: 100%;
+        height: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="w-100">
+      <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <div class="container">
+          <a class="navbar-brand fw-bold text-primary" href="#"
+            ><span>
+              <i class="fa-solid fa-truck-medical fw-bolder text-primary"></i
+            ></span>
+            klinik</a
+          >
+          <button
+            class="navbar-toggler d-lg-none"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#collapsibleNavId"
+            aria-controls="collapsibleNavId"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="collapsibleNavId">
+            <ul class="navbar-nav mt-2 mt-lg-0 ms-auto fw-bold">
+              <li class="nav-item">
+                <a class="nav-link active" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Services</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <section id="home">
+        <div class="container">
+          <div class="text text-center">
+            <h1>City Klinik</h1>
+            <a href="#" class="btn btn-outline-primary">AppointMent</a>
+          </div>
+        </div>
+      </section>
+    </header>
+    <!-- sec-2 -->
+    <!-- <div class="container py-5">
+      <div class="row ">
+
+
+
+        <script>
+
+    for (let i = 0; i < 10; i++) {
+                document.write(`
+        <div class="col-md-4 mb-4">
+          <img src="img/header-page.jpg" alt="" />
+        </div>
+                
+                
+                `)
+              }
+
+
+        </script>
+
+    </div> -->
+
+    <section id="contact" class="contact py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-md-6">
+            <a href="#" class="badge bg-primary btn">Appointment</a>
+            <h2 class="fs-1 mb-4 mt-2">
+              Make An Appointment To Visit Our Doctor
+            </h2>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut,
+              voluptatem.
+            </p>
+            <div
+              class="contact d-flex back-color p-3 align-items-center rounded-2 my-3"
+            >
+              <i class="fa-solid fa-mobile fs-3 text-primary"></i>
+              <div class="info d-flex flex-column ms-3">
+                <span class="text-secondary">Call Us Now</span>
+                <span class="fw-bold">+012 345 6789</span>
+              </div>
+            </div>
+            <div
+              class="contact d-flex back-color p-3 align-items-center rounded-2 my-3"
+            >
+              <i class="fa-solid fa-envelope fs-3 text-primary"></i>
+              <div class="info d-flex flex-column ms-3">
+                <span class="text-secondary">Mail Us Now</span>
+                <span class="fw-bold">info@gmail.com</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6">
+            <form action="" class="mt-5 p-4 border-2 rounded back-color">
+              <div class="row row-gap-4">
+                <div class="col-12 col-md-6">
+                  <input
+                    type="text"
+                    class="form-control"
+                    name="name"
+                    id="name"
+                    placeholder="Your Name"
+                  />
+                </div>
+                <div class="col-12 col-md-6">
+                  <input
+                    type="email"
+                    class="form-control"
+                    name="email"
+                    id="email"
+                    placeholder="Your Email"
+                  />
+                </div>
+                <div class="col-12 col-md-6">
+                  <input
+                    type="text"
+                    class="form-control"
+                    name="phone"
+                    id="phone"
+                    placeholder="Your Mobile"
+                  />
+                </div>
+                <div class="col-12 col-md-6">
+                  <select name="doctor" id="doctor" class="form-control">
+                    <option value="Choose Doctor">Choose Doctor</option>
+                  </select>
+                </div>
+                <div class="col-12 col-md-6">
+                  <input
+                    type="date"
+                    name="date"
+                    id="first-date"
+                    class="form-control"
+                  />
+                </div>
+                <div class="col-12 col-md-6">
+                  <input
+                    type="date"
+                    name="date"
+                    id="second-date"
+                    class="form-control"
+                  />
+                </div>
+              </div>
+              <textarea
+                name="describe"
+                id="describe"
+                class="form-control mt-4"
+                placeholder="Describe Your Problem"
+              ></textarea>
+              <input
+                type="submit"
+                value="Book Apointment"
+                class="btn btn-primary form-control mt-3"
+              />
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer></footer>
+
+    <div class="container">
+      <button
+        class="btn btn-dark border-0 p-3 px-4 rounded-circle fs-5 m-3"
+        id="topBtn"
+      >
+        <i class="fa fa-arrow-up"></i>
+      </button>
+    </div>
+
+    <!-- <input type="password" name="pass" id="pass">
+    <ul class="pass-list">
+      <li id="upper">upper</li>
+      <li id="lower">lower</li>
+      <li id="number">number</li>
+      <li id="length">8 to 20</li>
+    </ul>
+    <button id="btn" onclick="checkValidation()">ddd</button>
+    <script>
+      let pass = document.getElementById('pass')
+
+      let nums = /[0-9]/;
+      let upper = /[A-Z]/;
+      let lower = /[a-z]/;
+
+      function checkValidation(){
+        
+      }
+    </script> -->
+    <!-- js links  -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
